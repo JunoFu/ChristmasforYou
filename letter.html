@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Letter</title>
+    
+    <link rel="stylesheet" href="letter.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="photo1.html">Places</a>
+    <a href="thoughts.html">Thoughts</a>
+</nav>
+
+<h1 class="page-title">Merry Christmas</h1>
+
+<div class="tree-container">
+    <img src="image/tree1.png" class="tree">
+
+    <img src="image/envelope1.png" class="envelope" onclick="openLetter()">
+
+    <p>click the envelope </p>
+
+    <p id="hint" class="hint hidden">
+        What is fjn's favourite animal?
+    </p>
+
+</div>
+
+<div id="password-box" class="hidden">
+    <p></p>
+    <input type="password" id="password">
+    <button onclick="checkPassword()">Open</button>
+</div>
+
+<div id="letter-content" class="hidden">
+    <p>
+        Dear mjt,<br><br>
+写这个web的时候，删改了很久。<br>
+
+刚开学时，我不知道应该如何展示我的生活。<br>
+就算是强装适应，聪明如你一定会看出我的狼狈。<br><br>
+
+高考之后，我开始厌恶风险，希望寻找一条既定的人生道路，<br>
+但是我找不到100%成功的方法，也不存在按部就班的人生。<br>
+最关键的是我并不清楚我追求的具体是什么，而没有明确的目标便无法做出规划。<br><br>
+
+我以为自己会在大学里大干一场。<br>
+但现实比我想象中更复杂，我也第一次发现——<br>
+原来一个人会突然失去方向、甚至怀疑自己曾经的一切。<br><br>
+
+这段时间我学会了一些新的东西：<br>
+比如处理生活的杂务，煮溏心蛋:> ；<br>
+比如允许自己什么都不做，单纯的晒太阳看电影散步；<br>
+比如承认：我并不是永远都目标明确。<br><br>
+
+看了很多书，推翻了很多不成熟的观念：<br>
+比如可能人生没有也不需要确定的路径<br>
+没有人能事先看清事物之间的关系 connect the dots.<br>
+<br>
+
+我想说一句迟到的抱歉：<br>
+抱歉我没有解释，没有好好告别那段我们每天分享生活的日子。<br><br>
+
+对我来说，你从来不是过去的朋友。<br>
+而是我人生中非常非常重要的一段连结—————<br>
+是让我知道，世界上真的有人温柔、坚定、认真生活。<br><br>
+
+这个网站不是为了诉苦或者包装我的生活，<br>
+只是想说：<br>
+我还在努力找回自己，也一直记得你。<br><br>
+
+圣诞快乐。<br>
+祝新一年的阳光照在你的脸上。<br><br>
+
+————付佳诺
+    </p>
+</div>
+
+
+
+<script src="letter.js"></script>
+
+</body>
+</html>
